@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* خط أوضح وأشيك */
+}
+
+body {
+    background-color: #f4f6f9; 
+    padding-bottom: 3rem;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    color: #333;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff; 
+    width: 100%;
+    max-width: 450px;
+    gap: 8px; 
+    border-radius: 12px;
+    padding: 2rem;
+    margin-top: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #222;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #444;
+    margin-top: 4px;
+}
+
+input:not([type="checkbox"]), 
+select, 
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+
+input:not([type="checkbox"]):focus, 
+select:focus, 
+textarea:focus {
+    border-color: #007bff;
+}
+
+textarea {
+    resize: vertical; 
+    min-height: 80px;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    align-self: flex-start;
+    transform: scale(1.2);
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    margin-top: 1rem;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+button[type="reset"] {
+    background-color: transparent; 
+    color: #555;
+    border: 1px solid #ccc;
+    margin-top: 0.5rem;
+}
+
+button[type="reset"]:hover {
+    background-color: #eee;
+}

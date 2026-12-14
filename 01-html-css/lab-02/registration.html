@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="courses , skillup academy">
+    <link rel="stylesheet" href="registration.css">
+    <title>Register</title>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to SkillUp Academy</h1>
+    </header>
+    <main>
+        <form action="home.html">
+            <h2>Login</h2>
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter Full Name" required minlength="8">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="example@any.com" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter Your Number" required>
+
+            <label for="birth-date">Birth Date</label>
+            <input type="date" id="birth-date" name="birth-date" required>
+
+            <label for="contact">Contact method</label>
+            <select name="contact" id="contact">
+                <option value="phone">Phone</option>
+                <option value="whatsApp">WhatsApp</option>
+                <option value="telegram">Telegram</option>
+            </select>
+
+            <label for="train">Training track</label>
+            <select name="train" id="train">
+                <option value="full-stack">Full stack</option>
+                <option value="devops">Devops</option>
+                <option value="cloud">Cloud</option>
+            </select>
+
+            <label for="level">Current Level</label>
+            <select name="level" id="level">
+                <option value="level-1">level 1</option>
+                <option value="level-2">level 2</option>
+                <option value="level-3">level 3</option>
+            </select>
+
+            <label for="skill">Skills</label>
+            <input list="skills" id="skill" name="skill" required minlength="2">
+            <datalist id="skills">
+                <option value="HTML">
+                <option value="CSS">
+                <option value="JavaScript">
+                <option value="React">
+            </datalist>
+
+            <label for="start">Prefer Start</label>
+            <input type="datetime-local" id="start" name="start">
+
+
+            <label for="suggest">Suggestions</label>
+            <textarea name="suggest" id="suggest" placeholder="Enter your suggestions"></textarea>
+
+            <label for="cv">Upload CV</label>
+            <input type="file" id="cv" name="cv" required>
+
+            <label for="terms">Accepting terms and conditions</label>
+            <input type="checkbox" id="terms" name="terms" required>
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset Form</button>
+        </form>
+    </main>
+</body>
+
+</html>

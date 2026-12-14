@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="courses , upskills Academy">
+    <link rel="stylesheet" href="courses.css">
+    <title>Courses</title>
+</head>
+
+<body>
+    <nav>
+        <a href="courses.html" class="log-title">Courses</a>
+        <div class="links">
+            <a href="home.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="registration.html">Logout</a>
+        </div>
+    </nav>
+    <main>
+        <header>
+            <h1>Learn Now</h1>
+        </header>
+        <section class="courses">
+            <div class="course">
+                <h3>HTML</h3>
+                <picture class="html">
+                    <img src="resources/html.webp" alt="html-img">
+                </picture>
+                <p>Interactive, browser-based curriculum with step-by-step challenges and project builds. Good for
+                    beginners who want hands-on repetition and a free certificate</p>
+                <div class="time-level">
+                    <time datetime="2027-02">Feb 2027</time>
+                    <p>Level 1</p>
+                </div>
+            </div>
+            <div class="course">
+                <h3>CSS</h3>
+                <picture class="css">
+                    <img src="resources/css.webp" alt="css-img">
+                </picture>
+                <p>Interactive, browser-based curriculum with step-by-step challenges and project builds. Good for
+                    beginners who want hands-on repetition and a free certificate</p>
+                <div class="time-level">
+                    <time datetime="2027-04">Apr 2027</time>
+                    <p>Level 3</p>
+                </div>
+            </div>
+            <div class="course">
+                <h3>JavaScript</h3>
+                <picture class="js">
+                    <img src="resources/js.webp" alt="js-img">
+                </picture>
+                <p>Interactive, browser-based curriculum with step-by-step challenges and project builds. Good for
+                    beginners who want hands-on repetition and a free certificate</p>
+                <div class="time-level">
+                    <time datetime="2027-03">Mar 2027</time>
+                    <p>Level 2</p>
+                </div>
+            </div>
+        </section>
+        <section class="formCourses">
+            <h2>Course Inquiry Form </h2>
+            <form action="courses.html">
+                <label for="course">Course Name</label>
+                <select name="course" id="course">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JavaScript</option>
+                </select>
+
+                <label for="question">Question</label>
+                <textarea name="question" id="question"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

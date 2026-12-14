@@ -1,0 +1,83 @@
+h1{
+    text-align: center;
+    margin-bottom: 2rem;
+}
+picture {
+    display: block;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 1rem 0;
+}
+.smile-img{
+    transition: all 2s ease;
+    width: 200px;
+    height: 200px;
+}
+.smile-img:hover{
+    transform: rotate(360deg);
+    width: 300px;
+    height: 300px;
+}
+
+.sad-img{
+    position: relative;
+    left: 0;
+    width: 150px;
+    height: 150px;
+    animation: sad-move 4s ease-in-out infinite alternate;
+}
+
+@keyframes sad-move {
+    0%{
+        left: 0;
+        width: 150px;
+        height: 150px;
+        transform: rotate(0deg);
+    }
+    100%{
+        left: calc(100% - 200px);
+        width: 200px;
+        height: 200px;
+        transform: rotate(360deg);
+    }
+}
+
+.tiger-img{
+    transition: all 5s ease;
+}
+.tiger-pic:hover .tiger-img{
+    transform: rotateY(180deg) translateX(-100%);
+}
+
+.tiger-img2{
+    position: relative;
+    left: 0;
+    width: 100px;
+    height: auto;
+    animation: tiger-move 5s infinite alternate;
+
+}
+
+@keyframes tiger-move {
+    0%{
+        left: 0;
+        transform: rotateY(180deg);
+    }
+    48%{
+        left: calc(100% - 100px);
+        transform: rotateY(180deg);
+    }
+    52%{
+        left: calc(100% - 100px);
+        transform: rotateY(0deg);
+    }
+    96%{
+        left: 0;
+        transform: rotateY(0deg);
+    }
+    100%{
+        left: 0;
+        transform: rotateY(180deg);
+    }
+}

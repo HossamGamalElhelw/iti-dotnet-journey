@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header{
+    padding: 1.2rem;
+}
+.log-title{
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+.links{
+    display: flex;
+    gap: 1rem;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+a{
+    text-decoration: none;
+}
+.courses{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+}
+.course{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+.course h3,picture{
+    display: flex;
+    align-self: center;
+}
+.course h3{
+    font-size: 1.5rem;
+
+}
+
+.time-level{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #222;
+}
+
+.formCourses{
+    max-width: 500px;
+    margin: 0 auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    padding: 1rem;
+    margin-top: 2rem;
+}
+.formCourses h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: #222;
+    text-align: center;
+}
+.formCourses form {
+    display: flex;
+    flex-direction: column;
+}
+.formCourses label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+.formCourses select,
+.formCourses textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+.formCourses button {
+    padding: 12px;
+    background-color: #0066cc;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.formCourses button:hover {
+    background-color: #0052a3;
+}

@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+nav p {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+.links{
+    width: 20%;
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.2rem;
+}
+a{
+    text-decoration: none;
+}
+header{
+    padding-left: 1.5rem;
+    margin: 1rem 0;
+}
+main{
+    padding: 1rem;
+}
+.features-pics{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 1rem;
+}
+.features-pics figure{
+    width: 50%
+}
+.features-pics figure img{
+    width: 100%;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 0;
+    background-color: black;
+    color: aliceblue;
+    gap: 10px;
+}
+.social-icons img{
+    width: 30px;
+}
